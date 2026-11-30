@@ -4,7 +4,7 @@ import { Link } from 'react-router'
 const Header = () => {
   return (
     <>
-      <nav class="bg-white fixed w-full z-20 top-0 start-0 border-default">
+      <nav class="bg-white w-full z-20 top-0 start-0 border-default">
         <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
           <Link to="/" class="flex items-center space-x-3 rtl:space-x-reverse">
               <span class="self-center text-xl text-heading font-semibold whitespace-nowrap">Technology</span>
