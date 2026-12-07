@@ -22,7 +22,8 @@ const Product = () => {
                     </ul>
                 </aside>
 
-                <section className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4'>
+                {/* <section className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4'> */}
+                <section className='flex flex-wrap gap-4 w-[936px]'>
                     <article className='border border-gray-300 rounded-xl w-[300px] p-6'>
                         <img className='w-full' src="https://wptheme.co.in/organic-html/images/product/01.png" alt="product_name" />
                         <h2 className='font-bold text-xl'>Tomato</h2>
